@@ -1,0 +1,8 @@
+{
+  "name": "GAIGS",
+  "description": "Global AI-enabled decentralized governance, civic action feed, verifiable projects, closed-loop credits, and personal JARVIS assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

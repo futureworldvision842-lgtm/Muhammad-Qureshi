@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GAIGS</string>
+    <string name="tagline">Your world. Your decisions. Your power to act.</string>
+    <string name="brand_sub">NewDawn Civic Operating System</string>
+    <string name="cd_app_logo">GAIGS emblem</string>
+    <string name="cd_world_hero">GAIGS global network illustration</string>
+    <string name="cd_jarvis_orb">Personal JARVIS core orb</string>
+    <string name="cd_open_drawer">Open workspaces menu</string>
+    <string name="cd_notifications">Open notifications</string>
+    <string name="cd_profile">Open profile</string>
+    <string name="cd_jarvis_fab">Open JARVIS assistant</string>
+    <string name="cd_voice_input">Voice input for JARVIS</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_attach_media">Attach photo or video</string>
+</resources>
